@@ -44,7 +44,7 @@ I am a first-year Ph.D. candidate in Computer Science at the Hong Kong Universit
 
 ## Publications
 
-The complete publications page is available at [Publications](/publications/). Publications are also recorded here as requested.
+The complete publications page is available at [Publications]({{ site.baseurl }}/publications/). Publications are also recorded here as requested.
 
 ### 2025 preprints
 
