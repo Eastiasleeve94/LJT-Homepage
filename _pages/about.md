@@ -48,12 +48,12 @@ The complete publications page is available at [Publications]({{ site.baseurl }}
 
 ### 2025 preprints
 
-1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.** arXiv, 2025. First author: Junteng Liu. Authors: Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
-2. **On the Perception Bottleneck of VLMs for Chart Understanding.** arXiv, 2025. First author: Junteng Liu. Authors: Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.** arXiv, 2025. First author: Junteng Liu. Authors: Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He. A GitHub code repository is available.
+2. **On the Perception Bottleneck of VLMs for Chart Understanding.** arXiv, 2025. First author: Junteng Liu. Authors: Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He. Code repository: Vision4Chart (GitHub).
 
 ### 2024 conference papers
 
-3. **On the Universal Truthfulness Hyperplane Inside LLMs.** EMNLP 2024. First author: Junteng Liu. Authors: Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He.
+3. **On the Universal Truthfulness Hyperplane Inside LLMs.** EMNLP 2024. First author: Junteng Liu. Authors: Junteng Liu, Shiqi Chen, Yu Cheng, Junxian He. Code repository: Universal_Truthfulness_Hyperplane (GitHub).
 4. **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation.** ICML 2024. Authors: Shiqi Chen, Miao Xiong, Junteng Liu, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
 
 ### 2023 conference papers
