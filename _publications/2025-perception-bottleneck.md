@@ -2,6 +2,7 @@
 title: "On the Perception Bottleneck of VLMs for Chart Understanding"
 collection: publications
 permalink: /publication/2025-perception-bottleneck/
+pub_order: 2
 venue: "arXiv, 2025"
 authors: "Junteng Liu (first author), Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He"
 code_note: "GitHub code repository: Vision4Chart."
